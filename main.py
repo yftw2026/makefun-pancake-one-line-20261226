@@ -1,0 +1,1 @@
+print("Whisk 180g flour, 2 tsp baking powder, 1/2 tsp soda, 1 tbsp sugar, 1/2 tsp salt with 240ml buttermilk, 1 yolk and 30g melted butter (3:4 flour:buttermilk), fold in stiff egg white, rest 10 min, ladle onto 190C buttered pan, flip once when bubbles pop and edges set, 1 min more; tall, tender, golden.")
